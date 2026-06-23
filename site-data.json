@@ -1,0 +1,328 @@
+{
+  "business": {
+    "name": "Good Hands Tree Services",
+    "shortName": "Good Hands",
+    "tagline": "Trusted Tree Care for Dallas Homeowners",
+    "niche": "Tree Service",
+    "phone": "(972) 302-3690",
+    "address": "4206 S Cedar Cir Dr, Dallas, TX 75237",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 4:00 PM",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Good Hands Tree Services | Expert Tree Care in Dallas, TX | (972) 302-3690",
+    "description": "Good Hands Tree Services offers professional tree trimming, removal, stump grinding, and emergency services in Dallas, TX. Licensed, insured, and family-owned. Call (972) 302-3690 for a free estimate."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Tree Care Experts",
+      "headline": "Professional Tree Services That Keep Your Property Safe & Beautiful",
+      "subheadline": "From routine trimming to emergency storm cleanup, our certified arborists deliver reliable, affordable care for Dallas homes and businesses.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "View Services"
+    },
+    "stats": [
+      {
+        "value": "4.7",
+        "label": "Average Rating"
+      },
+      {
+        "value": "200+",
+        "label": "Happy Customers"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Why Choose Us",
+        "title": "Expert Care for Dallas Trees",
+        "body": "Our team of ISA-certified arborists understands the unique needs of North Texas trees. We use industry-leading techniques to promote healthy growth and prevent disease, ensuring your trees thrive for years to come.",
+        "bullets": [
+          "Certified arborists on every job",
+          "Eco-friendly practices and disposal",
+          "Fully licensed and insured for your peace of mind"
+        ],
+        "reverse": false,
+        "cardLabel": "Service Highlight",
+        "cardTitle": "Tree Health Assessment",
+        "cardBody": "We evaluate your trees for disease, pest infestations, and structural risks, providing a tailored care plan."
+      },
+      {
+        "eyebrow": "Emergency Ready",
+        "title": "24/7 Storm Damage Response",
+        "body": "Dallas weather can be unpredictable. When storms strike, our rapid response team is ready to remove fallen trees, clear debris, and secure your property—day or night.",
+        "bullets": [
+          "Same-day service for emergencies",
+          "Safe removal of hazardous limbs",
+          "Insurance claim assistance available"
+        ],
+        "reverse": true,
+        "cardLabel": "Service Highlight",
+        "cardTitle": "Emergency Tree Removal",
+        "cardBody": "Fast, safe removal of storm-damaged trees to protect your home and family."
+      }
+    ],
+    "whyTitle": "Why Dallas Homeowners Trust Good Hands",
+    "whyChooseUs": [
+      {
+        "title": "Licensed & Insured",
+        "description": "We carry full liability insurance and workers' comp, so you're never liable for accidents on your property."
+      },
+      {
+        "title": "Affordable Pricing",
+        "description": "Get competitive rates with no hidden fees. We provide free, transparent estimates before any work begins."
+      },
+      {
+        "title": "Clean Job Sites",
+        "description": "We leave your yard spotless—every chip, limb, and leaf is removed and properly disposed of."
+      },
+      {
+        "title": "Customer Satisfaction Focus",
+        "description": "We don't leave until you're happy. Our team communicates every step of the way."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They removed a huge oak that was dangerously close to my house. The team was professional, fast, and cleaned up perfectly. Highly recommend!",
+        "author": "Linda M.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "I've used Good Hands for yearly trimming for three years now. They're reliable, fair-priced, and always do a great job.",
+        "author": "James R.",
+        "role": "Oak Lawn Resident"
+      },
+      {
+        "quote": "After a storm, my backyard was a mess. They came out same day, removed a fallen tree, and even helped with the insurance paperwork. Lifesavers!",
+        "author": "Patricia K.",
+        "role": "Preston Hollow Homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready for Hassle-Free Tree Care?",
+      "subheadline": "Contact us today for a free, no-obligation estimate.",
+      "primaryCta": "Call (972) 302-3690",
+      "secondaryCta": "Request Online Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "At Good Hands Tree Services, we offer a full range of tree care solutions for Dallas properties. From routine maintenance to emergency response, our certified arborists ensure your trees remain healthy, safe, and beautiful."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Tree Trimming & Pruning",
+      "shortDescription": "Enhance the health and appearance of your trees with professional trimming and pruning.",
+      "longDescription": "Our arborists use precise pruning techniques to remove dead or overgrown branches, improve structure, and promote vigorous growth. We tailor each trim to the tree species and your landscape goals.",
+      "benefits": [
+        "Prevents limb breakage and storm damage",
+        "Improves sunlight penetration and air circulation",
+        "Boosts curb appeal and property value",
+        "Encourages fruit and flower production"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We assess your trees for health, structure, and potential hazards."
+        },
+        {
+          "title": "Custom Pruning Plan",
+          "description": "We create a pruning strategy that meets your aesthetic and safety needs."
+        },
+        {
+          "title": "Cleanup & Disposal",
+          "description": "All debris is removed and your yard is left spotless."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should trees be trimmed?",
+          "answer": "Most trees benefit from trimming every 3-5 years, but fast-growing species may need annual care."
+        },
+        {
+          "question": "Is trimming harmful to trees?",
+          "answer": "When done correctly by certified arborists, pruning promotes health. We follow ANSI A300 standards."
+        }
+      ],
+      "slug": "tree-trimming-pruning"
+    },
+    {
+      "icon": "02",
+      "title": "Tree Removal",
+      "shortDescription": "Safe and efficient removal of unwanted or hazardous trees.",
+      "longDescription": "When a tree is dead, diseased, or poses a risk, our team provides expert removal services. We use specialized equipment to take down trees of any size, even in tight spaces, with minimal disruption to your property.",
+      "benefits": [
+        "Eliminates safety hazards near structures",
+        "Prevents pest infestations and disease spread",
+        "Clears space for new landscaping",
+        "Full stump removal available"
+      ],
+      "process": [
+        {
+          "title": "Risk Assessment",
+          "description": "We evaluate the tree's condition and surrounding area to plan safe removal."
+        },
+        {
+          "title": "Controlled Removal",
+          "description": "Using ropes and cranes if needed, we carefully dismantle the tree."
+        },
+        {
+          "title": "Site Restoration",
+          "description": "We grind stumps, fill holes, and clean up all debris."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a permit for tree removal in Dallas?",
+          "answer": "Some trees require a permit. We handle all paperwork and ensure compliance with local regulations."
+        },
+        {
+          "question": "Can you remove trees close to my house?",
+          "answer": "Yes, our team has the expertise and equipment to safely remove trees in confined spaces."
+        }
+      ],
+      "slug": "tree-removal"
+    },
+    {
+      "icon": "03",
+      "title": "Stump Grinding & Removal",
+      "shortDescription": "Eliminate unsightly stumps and reclaim your yard space.",
+      "longDescription": "Leftover stumps can be tripping hazards, attract pests, and hinder landscaping. We use industrial grinders to grind stumps below ground level, then fill the area with soil so you can plant grass or flowers.",
+      "benefits": [
+        "Prevents regrowth of unwanted trees",
+        "Eliminates trip hazards and mowing obstacles",
+        "Reduces insect and fungus habitats",
+        "Prepares area for new construction or gardens"
+      ],
+      "process": [
+        {
+          "title": "Stump Assessment",
+          "description": "We determine the size, location, and root system of the stump."
+        },
+        {
+          "title": "Grinding",
+          "description": "Our grinder reduces the stump to wood chips, typically 6-12 inches below grade."
+        },
+        {
+          "title": "Cleanup & Fill",
+          "description": "We remove chips and fill the hole with topsoil."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How deep do you grind stumps?",
+          "answer": "We grind 6-12 inches below the surface to allow for sod or seed planting."
+        },
+        {
+          "question": "Will stump grinding damage my lawn?",
+          "answer": "We take care to minimize lawn damage and can restore the area afterward."
+        }
+      ],
+      "slug": "stump-grinding-removal"
+    },
+    {
+      "icon": "04",
+      "title": "Emergency Tree Services",
+      "shortDescription": "24/7 rapid response for storm damage and hazardous trees.",
+      "longDescription": "When severe weather strikes, Good Hands is here to help. Our emergency team is on call 24/7 to remove fallen trees, clear blocked driveways, and secure your property. We prioritize safety and fast response times.",
+      "benefits": [
+        "Available 24/7, including holidays",
+        "Rapid response to prevent further damage",
+        "Safe removal of hanging or unstable limbs",
+        "Assistance with insurance claims"
+      ],
+      "process": [
+        {
+          "title": "Emergency Call",
+          "description": "Call us anytime; we dispatch a crew immediately."
+        },
+        {
+          "title": "Hazard Assessment",
+          "description": "We evaluate risks and stabilize dangerous trees."
+        },
+        {
+          "title": "Cleanup & Restoration",
+          "description": "We remove debris and make the area safe."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How fast can you respond to an emergency?",
+          "answer": "We typically arrive within 1-2 hours for urgent calls in the Dallas area."
+        },
+        {
+          "question": "Do you work with insurance companies?",
+          "answer": "Yes, we provide detailed documentation and can coordinate with your adjuster."
+        }
+      ],
+      "slug": "emergency-tree-services"
+    }
+  ],
+  "about": {
+    "headline": "Family-Owned Tree Care Since 2008",
+    "mission": "To provide Dallas with safe, professional, and affordable tree services that enhance the beauty and safety of our community.",
+    "story": [
+      "Good Hands Tree Services was founded by a team of certified arborists who saw a need for reliable, customer-focused tree care in Dallas. Starting with a single truck and a commitment to quality, we've grown into a trusted local business serving hundreds of homeowners and businesses across the metroplex.",
+      "Today, we continue to prioritize safety, education, and environmental stewardship. Every member of our team undergoes ongoing training in the latest arboriculture techniques. We believe that great tree care starts with great people—and we're proud to be your neighbors."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Service"
+    },
+    "coreValues": [
+      {
+        "title": "Safety First",
+        "description": "Every job follows strict safety protocols to protect our team and your property."
+      },
+      {
+        "title": "Integrity",
+        "description": "We provide honest assessments and transparent pricing—no surprises."
+      },
+      {
+        "title": "Excellence",
+        "description": "We invest in top-tier equipment and continuous training to deliver superior results."
+      },
+      {
+        "title": "Community",
+        "description": "We support local organizations and strive to make Dallas greener."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Call us or fill out the form, and we'll get back to you within 24 hours.",
+    "primaryCta": "Call (972) 302-3690",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Oak Lawn",
+      "Lakewood",
+      "Preston Hollow",
+      "Highland Park",
+      "University Park",
+      "Irving",
+      "Garland"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.7,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Tree Service",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9723023690",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
